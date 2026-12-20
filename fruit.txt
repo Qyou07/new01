@@ -1,0 +1,5 @@
+new fruit
+banana
+apple
+香蕉
+苹果
